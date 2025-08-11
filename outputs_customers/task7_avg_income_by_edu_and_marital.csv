@@ -1,0 +1,26 @@
+﻿educational_level,marital_status,avg_annual_income
+Basic,Relationship,76668.0
+Basic,Divorced,72282.0
+Basic,Widowed,39753.29
+Basic,Married,33443.25
+Basic,Single,29350.12
+Graduation,Relationship,62589.5
+Graduation,Married,51940.8
+Graduation,Single,44367.75
+Graduation,Divorced,41246.67
+Graduation,Widowed,37090.5
+High School,Relationship,58984.5
+High School,Widowed,34254.71
+High School,Married,29821.33
+High School,Single,15540.67
+High School,Divorced,2053.0
+Master,Single,48396.0
+Master,Relationship,43180.0
+Master,Married,37398.57
+Master,Widowed,36230.0
+Master,Divorced,23064.5
+PhD,Divorced,61003.67
+PhD,Widowed,40113.75
+PhD,Relationship,35310.0
+PhD,Married,26915.0
+PhD,Single,18382.0

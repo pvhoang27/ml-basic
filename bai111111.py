@@ -1,0 +1,1 @@
+so_tien_gui = int(input("Nhap so tien gui: "))
